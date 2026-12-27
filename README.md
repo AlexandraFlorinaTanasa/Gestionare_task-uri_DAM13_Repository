@@ -3,3 +3,5 @@ The company wants to develop a Web application for task management in an Agile t
 
 
 Team: Ancuța CT. Constantin-Alexandru, Tanasă F. Alexandra-Florina, Grădinaru BD. Cosmin Gabriel
+
+#Dezvoltarea Aplicatiilor Multistrat
